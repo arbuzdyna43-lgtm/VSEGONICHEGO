@@ -1,0 +1,60 @@
+* { margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    background-color: #EFE8EB;
+    font-family: "IBM Plex Mono", monospace;
+
+}
+.logo{
+ color:#DD4882; 
+ font-size: 160px;
+ font-weight:  700;
+ text-align: left;
+ transform: rotate(-7.8deg);
+ line-height: 0.9;
+ transition: transform 0.5s ease;
+}
+.logo-container{
+ display:flex;
+ justify-content:center;
+ align-items: center;
+ height: 100vh;
+ overflow: hidden;
+}
+.logo:hover {
+    transform: rotate(-7.8deg) scale(2.2);
+}
+.poloska {
+    width: 100%;
+    height: 80px;
+    background-color: #5B3940;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+.poloska-container {
+    display: flex;
+    width: max-content;
+    animation: running 20s linear infinite;
+}
+.poloska-text {
+    display: flex;
+    flex-shrink: 0;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 40px;
+    font-weight: 500;
+    color: #EFE8EB;
+    white-space: nowrap;
+}
+.poloska-text span {
+    padding-right: 60px;
+}
+@keyframes poloska-container {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
