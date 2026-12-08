@@ -28,33 +28,30 @@ html, body {
 .logo:hover {
     transform: rotate(-7.8deg) scale(2.2);
 }
-.poloska {
+
+.poloska-container {
     width: 100%;
     height: 80px;
     background-color: #5B3940;
-    overflow: hidden;
     display: flex;
     align-items: center;
-}
-.poloska-container {
-    display: flex;
-    width: max-content;
-    animation: running 20s linear infinite;
+    overflow:hidden;
 }
 .poloska-text {
     display: flex;
     flex-shrink: 0;
+    white-space: nowrap;
+    animation: poloska 13s linear infinite;
+}
+.poloska-text span {
     font-family: "IBM Plex Mono", monospace;
     font-size: 40px;
     font-weight: 500;
     color: #EFE8EB;
-    white-space: nowrap;
+    padding-right: 24px;
 }
-.poloska-text span {
-    padding-right: 60px;
-}
-@keyframes poloska-container {
-    from { transform: translateX(0); }
-    to   { transform: translateX(-50%); }
+@keyframes poloska {
+    from { transform: translateX(-50%); }
+    to   { transform: translateX(0); }
 }
 
