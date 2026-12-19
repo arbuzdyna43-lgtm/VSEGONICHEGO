@@ -139,23 +139,48 @@ html, body {
 .threeframes {
     display: grid;
     grid-template-columns: 38% 34% 28%;
+    grid-template-rows: 100%;
     width: 100%;
     height: 28vw;
     gap: 0;
 }
 .lines {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    width: 100%;
+    height: 100%;
     overflow: hidden;
+    min-width: 0;
 }
 .line {
-    width: 16.6%;
+    width: 100%;
     height: 100%;
     background-color: #5B3940;
     mask-repeat: no-repeat;
     mask-position: center;
-    mask-size: 100% 100%;
+    mask-size: contain;
+    transition: background-color 1s ease;
+}
+
+.line:hover{
+    background-color: #3452C6;
+    transition: background-color 0.15s ease;
+}
+.lines-track {
+    display: grid;
+    grid-template-columns: repeat(2, 71fr 81fr 95fr 111fr 85fr 53fr);
+    width: 200%;
+    height: 100%;
+    animation: linesRight 8s linear infinite;
+
+}
+
+@keyframes linesRight {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
 }
 .line1 {
     mask-image: url("../images/line1.svg");
