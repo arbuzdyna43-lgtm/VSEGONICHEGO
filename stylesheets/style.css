@@ -156,7 +156,7 @@ html, body {
     background-color: #5B3940;
     mask-repeat: no-repeat;
     mask-position: center;
-    mask-size: contain;
+    mask-size: cover;
     transition: background-color 1s ease;
 }
 
@@ -166,7 +166,7 @@ html, body {
 }
 .lines-track {
     display: grid;
-    grid-template-columns: repeat(2, 71fr 81fr 95fr 111fr 85fr 53fr);
+    grid-template-columns: repeat(2, 86fr 88fr 87fr 85fr 69fr 78fr);
     width: 200%;
     height: 100%;
     animation: linesRight 8s linear infinite;
