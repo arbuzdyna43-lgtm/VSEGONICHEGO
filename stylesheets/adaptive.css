@@ -1,0 +1,69 @@
+@media (min-width: 600px) and (max-width: 1024px) and (orientation: portrait) {
+    .logo-container {
+        height: 65.5vw;
+    }
+    .logo {
+        font-size: 17.7vw;
+        line-height: 1;
+    }
+    .logo:hover {
+        transform: rotate(-7.8deg) scale(1.4);
+        line-height: 1;
+    }
+    .poloska-container {
+        height: 9vw;
+    }
+    .poloska-text span {
+        font-size: 5.2vw;
+    }
+    .fall-objects .TV img,
+    .fall-objects .TV::after {
+        transform-origin: 25% center;
+    }
+    .fall-objects .PLANE img,
+    .fall-objects .PLANE::after {
+        transform-origin: 75% center;
+    }
+    @supports not (mask-size: contain) {
+        .shkaf  {
+             -webkit-mask: url("../images/shkaf.svg") center / contain no-repeat; 
+            }
+        .krovat { 
+            -webkit-mask: url("../images/krovat.svg") center / auto 70% no-repeat; 
+        }
+        .stul   {
+             -webkit-mask: url("../images/stul.svg") center / auto 90% no-repeat; 
+            }
+        .line {
+            -webkit-mask-position: center;
+            -webkit-mask-repeat: no-repeat;
+            -webkit-mask-size: cover;
+        }
+        .line1 {
+             -webkit-mask-image: url("../images/line1.svg"); 
+            }
+        .line2 {
+             -webkit-mask-image: url("../images/line2.svg"); 
+            }
+        .line3 {
+             -webkit-mask-image: url("../images/line3.svg"); 
+            }
+        .line4 {
+             -webkit-mask-image: url("../images/line4.svg"); 
+            }
+        .line5 {
+             -webkit-mask-image: url("../images/line5.svg"); 
+            }
+        .line6 {
+             -webkit-mask-image: url("../images/line6.svg"); 
+            }
+        .fall-objects div::after {
+            -webkit-mask: var(--shape) center / contain no-repeat;
+        }
+    }
+    @supports not (translate: 0 4vw) {
+        .lenta {
+            margin-top: 8vw;
+        }
+    }
+}
