@@ -180,7 +180,6 @@ html, body {
     grid-template-columns: 100%;
     place-items: start;
     width: 100%;
-    max-width: 145vh;
     margin: 0 auto;
     overflow: hidden;
 }
@@ -260,12 +259,12 @@ html, body {
     --shape: url("../images/PLANE.svg");
 }
 .blue-lines {
-    width: 120%;
+    width: 100%;
     padding-top: 23%;
     background-color: #3551C9;
     background-image: url("../images/whitestripes.svg");
     background-position: center;
-    background-size: contain;
+    background-size: 110% auto;
     background-repeat: no-repeat;
     overflow: hidden;
     transition: none;
