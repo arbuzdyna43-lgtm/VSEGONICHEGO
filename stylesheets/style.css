@@ -277,40 +277,51 @@ html, body {
     width: 67.6%;
     margin-left: 20.86%;
     margin-top: 16.47%;
+    pointer-events: none;
 }
 .pink_strela1 {
     width: 18.96%;
     align-self: end;
 }
+.pink_strela1:hover { content: url("../images/pink_strelaTHIN1.svg"); }
 .pink_strela2 {
     width: 22.11%;
     margin-top: 32.65%;
 }
+.pink_strela2:hover { content: url("../images/pink_strelaTHIN2.svg"); }
 .pink_strela3 {
     width: 28.84%;
     margin-top: 6.81%;
 }
+.pink_strela3:hover { content: url("../images/pink_strelaTHIN3.svg"); }
 .pink_strela4 {
     width: 46.27%;
 }
+.pink_strela4:hover { content: url("../images/pink_strelaTHIN4.svg"); }
 .pink_strela5 {
     width: 28.26%;
     margin-left: 34.04%;
 }
+.pink_strela5:hover { content: url("../images/pink_strelaTHIN5.svg"); }
 .pink_strela6 {
     width: 17%;
     margin-left: 69.47%;
+    transform: translateY(-6%)
 }
+.pink_strela6:hover { content: url("../images/pink_strelaTHIN6.svg");}
 .pink_strela7 {
     width: 14.8%;
     justify-self: end;
 }
+.pink_strela7:hover { content: url("../images/pink_strelaTHIN7.svg"); }
 .pink_strela8 {
     width: 11.8%;
     justify-self: end;
     margin-top: 21.38%;
 }
+.pink_strela8:hover { content: url("../images/pink_strelaTHIN8.svg"); }
 .pink_strela9 {
     width: 10.4%;
     place-self: end;
 }
+.pink_strela9:hover { content: url("../images/pink_strelaTHIN9.svg"); }
