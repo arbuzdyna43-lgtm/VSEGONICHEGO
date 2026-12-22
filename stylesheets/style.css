@@ -196,6 +196,7 @@ html, body {
 
 .line4 {
     mask-image: url("../images/line4.svg");
+    transform: translateX(-10%);
 }
 
 .line5 {
@@ -204,6 +205,7 @@ html, body {
 
 .line6 {
     mask-image: url("../images/line6.svg");
+    transform: translateX(8%);
 }
 .walkingbag {
     display: flex;
