@@ -75,7 +75,6 @@ html, body {
     mask-position: center;
     mask-size: contain;
     animation: painting 9s infinite ease-in-out;
-
 }
 .shkaf {
     mask-image: url("../images/shkaf.svg");
@@ -87,7 +86,6 @@ html, body {
     mask-size: auto 70%;
     animation-delay: 0s;
 }
-
 .stul {
     mask-image: url("../images/stul.svg");
     mask-size: auto 90%;
@@ -122,29 +120,23 @@ html, body {
     width: 200%;
     height: 100%;
     animation: linesRight 8s linear infinite;
-
 }
 .line1 {
     mask-image: url("../images/line1.svg");
 }
-
 .line2 {
     mask-image: url("../images/line2.svg");
 }
-
 .line3 {
     mask-image: url("../images/line3.svg");
 }
-
 .line4 {
     mask-image: url("../images/line4.svg");
     transform: translateX(-10%);
 }
-
 .line5 {
     mask-image: url("../images/line5.svg");
 }
-
 .line6 {
     mask-image: url("../images/line6.svg");
     transform: translateX(8%);
@@ -198,6 +190,17 @@ html, body {
     width: 18.96%;
     align-self: end;
 }
+.fall-objects {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 84%;
+    margin: 0 auto;
+    padding: 0 6%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
 .fall-objects > div {
     width: 24%;
     animation-timing-function: ease-in;
@@ -246,7 +249,6 @@ html, body {
 .TV {
     --shape: url("../images/TV.svg");
 }
-
 .CAR {
     --shape: url("../images/CAR.svg");
 }
