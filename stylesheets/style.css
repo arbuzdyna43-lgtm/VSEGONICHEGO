@@ -260,4 +260,76 @@ html, body {
     transform: scale(5.4) translateX(1.1%) translateY(-0.81%);
   }
 }
+.bag-arrows {
+    -unit: calc(100% / 1366);
 
+    display: grid;
+    grid-template: 100% / 100%;
+    place-items: start;
+
+    width: 100%;
+    aspect-ratio: 1366 / 862;
+
+    margin-top: calc(4 * var(--unit));
+    overflow: hidden;
+}
+.bag-arrows img {
+    grid-area: 1 / 1;
+
+    width: calc(var(--w) * var(--unit));
+    height: auto;
+
+    margin-left: calc(var(--x) * var(--unit));
+    margin-top: calc(var(--y) * var(--unit));
+}
+.bigbag {
+    --x: 285;
+    --y: 225;
+    --w: 923;
+}
+.pink_strela1 {
+    --x: 0;
+    --y: 652;
+    --w: 259;
+}
+.pink_strela2 {
+    --x: 0;
+    --y: 446;
+    --w: 302;
+}
+
+.pink_strela3 {
+    --x: 0;
+    --y: 93;
+    --w: 394;
+}
+.pink_strela4 {
+    --x: 0;
+    --y: 0;
+    --w: 632;
+}
+.pink_strela5 {
+    --x: 465;
+    --y: 0;
+    --w: 386;
+}
+.pink_strela6 {
+    --x: 949;
+    --y: 0;
+    --w: 232;
+}
+.pink_strela7 {
+    --x: 1164;
+    --y: 0;
+    --w: 202;
+}
+.pink_strela8 {
+    --x: 1205;
+    --y: 292;
+    --w: 161;
+}
+.pink_strela9 {
+    --x: 1224;
+    --y: 665;
+    --w: 142;
+}
