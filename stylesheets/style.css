@@ -278,6 +278,7 @@ html, body {
     margin-left: 20.86%;
     margin-top: 16.47%;
     pointer-events: none;
+    transform: translateZ(0);
 }
 .pink_strela1 {
     width: 18.96%;
@@ -325,3 +326,66 @@ html, body {
     place-self: end;
 }
 .pink_strela9:hover { content: url("../images/pink_strelaTHIN9.svg"); }
+.fall-objects{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 70%;
+    margin: 0 auto;
+    padding: 0 2.5vh;
+    box-sizing: border-box;
+    overflow: hidden;
+    z-index: -1;
+}
+.fall-objects img {
+    width: 24%;
+    height: auto;
+    object-fit: contain;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+
+}
+.fall-objects .TV {
+    animation-name: fallTV;
+    animation-duration: 3.2s;
+    transform: translateY(-245%);
+}
+.fall-objects .CAR {
+    animation-name: fallCar;
+    animation-duration: 4.5s;
+    transform: translateY(-240%);
+}
+.fall-objects .TABLE {
+    animation-name: fallTable;
+    animation-duration: 3.8s;
+    transform: translateY(-250%);
+}
+.fall-objects .PLANE {
+    animation-name: fallPlane;
+    animation-duration: 2.9s;
+    transform: translateY(-249%);
+}
+@keyframes fallTV {
+    0% { transform: translateY(-245%); opacity: 1; }
+    80% { transform: translateY(245%); opacity: 1; }
+    100% { transform: translateY(250%); opacity: 1;}
+}
+
+@keyframes fallCar {
+    0% { transform: translateY(-240%); opacity: 1; }
+    80% { transform: translateY(240%); opacity: 1; }
+    100% { transform: translateY(250%); opacity: 1;}
+}
+
+@keyframes fallTable {
+    0% { transform: translateY(-250%); opacity: 1; }
+    80% { transform: translateY(250%); opacity: 1;}
+    100% { transform: translateY(257%); opacity: 1;}
+}
+
+@keyframes fallPlane {
+    0% { transform: translateY(-249%); opacity: 1; }
+    80% { transform: translateY(249%); opacity: 1; }
+    100% { transform: translateY(259%); opacity: 1;}
+}
