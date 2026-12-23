@@ -4,12 +4,16 @@
         height: 65.5vw;
     }
     .logo {
-        font-size: 17.7vw;
-        line-height: 1;
+    font-size: 16.5vw;
+    margin-left: 3%;
+    -webkit-user-select: none;
+    user-select: none;
     }
     .logo:hover, .logo:active {
         transform: rotate(-7.8deg) scale(1.4);
         line-height: 1;
+        line-height: 0.88;
+        transition: transform 0.2s ease, line-height 0.2s ease;
     }
     .poloska-container {
         height: 9vw;

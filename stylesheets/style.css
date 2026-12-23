@@ -160,12 +160,16 @@ html, body {
     overflow: hidden;
     background-color: #EFE8EB;
 }
+.GLUBINA object,
 .GLUBINA img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+.GLUBINA object {
+    pointer-events: none;
     animation: close 2.8s ease-in-out infinite alternate;
-    transform: scale(1.97) translateX(1.1%) translateY(-0.81%)
 }
 .bag-arrows {
     display: grid;
