@@ -190,17 +190,6 @@ html, body {
     width: 18.96%;
     align-self: end;
 }
-.fall-objects {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    height: 84%;
-    margin: 0 auto;
-    padding: 0 6%;
-    box-sizing: border-box;
-    overflow: hidden;
-}
 .fall-objects > div {
     width: 24%;
     animation-timing-function: ease-in;
