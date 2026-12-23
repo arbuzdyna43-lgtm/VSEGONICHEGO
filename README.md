@@ -6,7 +6,7 @@
 (https://arbuzdyna43-lgtm.github.io/VSEGONICHEGO/)
 
 Скриншот
-!Главная страница(images/screenshot.png)
+Главная страница(images/screenshot.png)
 
 Автор
 Виктория Ваштай, БДЗ266
